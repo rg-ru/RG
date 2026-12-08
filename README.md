@@ -195,3 +195,11 @@ Die Fahrradwerkstatt erklärt Kalender, Anfragen und Experiment vor der bisherig
 Inhalte: `workshops/guide-content.js` und `workshops/rewind/intro-content.js`. Oberfläche: `workshops/guide.js`, `workshops/guide.css` und `workshops/rewind/intro.js`. Regel-Logik bleibt in den bestehenden Engines. Diese Überarbeitung wird auf ausdrücklichen Wunsch des Inhabers als vorläufige GitHub-Pages-Version veröffentlicht.
 
 Browserprüfung: Einführung, Pause, Szenenauswahl und Überspringen; Zimmer-Hotspots; beide Datenauswahlen; sichere Entscheidungen mit 4/4 Prüffällen; riskante Entscheidungen mit 0/4 und Rücksprung zur passenden Regel; Kopieren; Übergang ins freie Labor; Fahrradwerkstatt mit Mitdenkfrage und anschließendem Doppelzusage-Lauf. Bei 390 und 320 Pixeln keine horizontale Überbreite. JavaScript-Konsole ohne Fehler.
+
+## Workshop als Einstieg in Arbeitsabläufe
+
+Die Workshop-Seite positioniert das Angebot unter „Mit KI Routinearbeit automatisieren.“ als Einstieg in eine eigene Betriebsroutine. Ein anklickbarer Ablauf zeigt Kundenanfrage → KI-Vorbereitung → Prüfung von Preis und Termin durch das Team. Der Live-Workshop umfasst Routinenwahl, Regeln und Zuständigkeit, Beispieldaten sowie den Vergleich des Aufwands vorher und nachher. Eine kopierbare Vorlage enthält Auslöser, KI-Aufgabe, Freigabe und zuständige Person.
+
+Das Praxislabor bleibt die kostenlose Probe einer geänderten Freigaberegel; anschließend führt „Mit Dan sprechen“ zum Kontakt. Der mögliche Zeit- und Kostennutzen wird als betriebsabhängig erklärt. Einrichtung, Prüfung, Nacharbeit, Toolkosten und Pflege sind Teil der Betrachtung; es gibt keine garantierten Einsparungen. Eine spätere technische Anbindung wird separat besprochen.
+
+Neue Darstellung und Interaktion: `workshops/offer.css` und `workshops/offer.js`. Browserprüfung: Ablauf-Tabs per Klick und Tastatur, Kopieren, Kontakt-Sprungziel sowie 390/320 Pixel ohne horizontale Überbreite. Konsole ohne Fehler. Diese inhaltliche Überarbeitung wird auf ausdrücklichen Wunsch des Inhabers auf GitHub Pages veröffentlicht.

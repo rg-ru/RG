@@ -5,7 +5,7 @@
   "description": "Die lokale RG Labs Website — HTML, CSS und JavaScript ohne Abhängigkeiten.",
   "scripts": {
     "dev": "node scripts/serve.mjs",
-    "check": "node --check workshops/guide-content.js && node --check workshops/guide.js && node --check workshops/rewind/intro-content.js && node --check workshops/rewind/intro.js && node --check assets/overview.js && node --check workshops/rewind/scenario.js && node --check workshops/rewind/engine.js && node --check workshops/rewind/ui.js && node --check workshops/engine.js && node --check workshops/workshops.js && node --check workshops/content.js && node --check app.js && node --check config.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check scripts/site-contact.mjs",
+    "check": "node --check workshops/offer.js && node --check workshops/guide-content.js && node --check workshops/guide.js && node --check workshops/rewind/intro-content.js && node --check workshops/rewind/intro.js && node --check assets/overview.js && node --check workshops/rewind/scenario.js && node --check workshops/rewind/engine.js && node --check workshops/rewind/ui.js && node --check workshops/engine.js && node --check workshops/workshops.js && node --check workshops/content.js && node --check app.js && node --check config.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check scripts/site-contact.mjs",
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs dist",
     "test": "node --test tests/*.test.mjs"

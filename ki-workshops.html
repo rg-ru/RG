@@ -4,17 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101010">
-  <meta name="description" content="KI im Betrieb verstehen und ausprobieren: kostenlose Simulationen, interaktive Übungen und ein 60-Minuten-Workshop fürs Team.">
-  <title>KI-Workshops — RG Labs</title>
+  <meta name="description" content="Mit KI Routinearbeit automatisieren: eigene Abläufe auswählen, mit Beispieldaten testen und Freigaben festlegen. Gratisprobe und 60-Minuten-Workshop mit Dan.">
+  <title>Mit KI Routinearbeit automatisieren — RG Labs</title>
   <link rel="icon" href="assets/rg-labs-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="workshops/workshops.css">
   <link rel="stylesheet" href="workshops/guide.css">
+  <link rel="stylesheet" href="workshops/offer.css">
+  <script src="workshops/offer.js" defer></script>
   <script type="module" src="workshops/workshops.js"></script>
   <script src="config.js" defer></script>
   <script src="app.js" defer></script>
 </head>
-<body>
+<body class="workshop-offer-page">
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
   <div class="dark-intro masthead">
     <header class="header wrap">
@@ -31,22 +33,38 @@
       <section id="start" class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-layout">
           <div class="hero-copy">
-            <p class="eyebrow hero-label">KI für euren Betriebsalltag</p>
-            <h1 id="hero-title">KI verstehen.<br><span>Im Alltag anwenden.</span></h1>
-            <p class="hero-description">Probiert KI an konkreten Aufgaben aus. Entdeckt unsere Gratisübungen oder lernt mit eurem Team, wie ihr KI im Betrieb sinnvoll einsetzt.</p>
-            <div class="hero-actions"><a class="button button-light" href="praxislabor.html">Gratisübung starten</a><a class="text-link" href="#workshop">Live-Workshop</a></div>
+            <p class="eyebrow hero-label">KI-Workshop · Von der Routine zum Ablauf</p>
+            <h1 id="hero-title">Mit KI Routinearbeit<br><span>automatisieren.</span></h1>
+            <p class="hero-description">Wir zeigen euch, wie ihr wiederkehrende Aufgaben vereinfacht, Ergebnisse verbessert und KI fest in euren Arbeitsalltag einbaut.</p>
+            <p class="offer-hero-hook">Wenn Routinearbeit weniger Zeit bindet, kann das Kosten senken. Wir prüfen mit euch, bei welchem Ablauf sich der Einsatz lohnt.</p><div class="hero-actions"><a class="button button-light" href="praxislabor.html">Gratisprobe starten</a><a class="text-link" href="#kontakt">Mit Dan sprechen</a></div>
           </div>
           <a class="hero-preview" href="#beispiel" aria-label="Kurze KI-Demo entdecken">
-            <div class="preview-caption"><span>Von der Anfrage zum nächsten Schritt</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6M9 13h4"/></svg></div>
+            <div class="preview-caption"><span>Von der Anfrage zur geprüften Antwort</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6M9 13h4"/></svg></div>
             <div class="preview-request"><div class="preview-card-heading"><span class="preview-avatar">K</span><span>Kundenanfrage<small>Beispiel · Handwerksbetrieb</small></span><span class="preview-mail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span></div><p>„Wir möchten unsere Terrasse erneuern. Könnt ihr uns eine grobe Einschätzung geben?“</p></div>
             <div class="preview-connection" aria-hidden="true"><span></span><span></span><span></span></div>
-            <div class="preview-result"><div class="preview-card-heading"><span class="preview-monogram">RG</span><span>Aus Text wird Struktur.<small>Ein möglicher nächster Schritt</small></span></div><p>Freundlich antworten.<br>Die richtigen Fragen stellen.</p><div class="preview-tags"><span>Fläche</span><span>Belag</span><span>Ort</span></div><div class="preview-review"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m7 10 2 2 4-4"/></svg><span>Vom Team prüfen lassen</span></div></div>
+            <div class="preview-result"><div class="preview-card-heading"><span class="preview-monogram">RG</span><span>KI bereitet vor.<small>Vorsortieren · Lücken erkennen · Entwurf</small></span></div><p>Freundlich antworten.<br>Die richtigen Fragen stellen.</p><div class="preview-tags"><span>Fläche</span><span>Belag</span><span>Ort</span></div><div class="preview-review"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m7 10 2 2 4-4"/></svg><span>Vom Team prüfen lassen</span></div></div>
             <div class="preview-bottom"><span>Mit erfundenen Beispieldaten</span><span>Demo ansehen</span></div>
           </a>
         </div>
-        <div class="hero-baseline"><p>Für kleine Unternehmen.<br><span>Mit großen Möglichkeiten.</span></p><div class="hero-topics" aria-label="Unsere Schwerpunkte"><span>Ausprobieren</span><span>Verstehen</span><span>Im Team anwenden</span></div></div>
+        <div class="hero-baseline"><p>Für kleine Unternehmen.<br><span>Mit großen Möglichkeiten.</span></p><div class="hero-topics" aria-label="Unsere Schwerpunkte"><span>Routine vereinfachen</span><span>Qualität prüfen</span><span>Abläufe festlegen</span></div></div>
       </section>
   </div>
+
+
+  <section id="ablauf" class="offer-flow section wrap" aria-labelledby="flow-title">
+    <div class="offer-heading"><p class="eyebrow">Ein Beispiel aus dem Betrieb</p><h2 id="flow-title">So wird aus einer Aufgabe<br>ein automatischer Ablauf.</h2><p>Die KI übernimmt die Vorbereitung nach klaren Regeln. Preis, Termin und Freigabe bleiben bei eurem Team. Tippt auf einen Schritt und seht, wie die Arbeit übergeben wird.</p></div>
+    <div class="offer-flow-tabs" data-flow-tabs aria-label="Schritte im Beispielablauf">
+      <button id="flow-tab-incoming" data-flow="incoming" aria-controls="flow-incoming"><span>01 · Auslöser</span><strong>Kundenanfrage <br>kommt rein.</strong><i aria-hidden="true">→</i></button>
+      <button id="flow-tab-ai" data-flow="ai" aria-controls="flow-ai"><span>02 · KI-Aufgabe</span><strong>KI sortiert vor <br>und bereitet vor.</strong><i aria-hidden="true">→</i></button>
+      <button id="flow-tab-review" data-flow="review" aria-controls="flow-review"><span>03 · Menschliche Freigabe</span><strong>Euer Team prüft <br>und gibt frei.</strong><i aria-hidden="true">✓</i></button>
+    </div>
+    <div class="offer-flow-panels">
+      <article id="flow-incoming" aria-labelledby="flow-tab-incoming"><div><p class="eyebrow">Eine Nachricht löst den Ablauf aus</p><h3>Eine Anfrage.<br>Ein klarer Startpunkt.</h3><p>Eine neue Kundenmail landet im Postfach. Der Ablauf erkennt die Art der Anfrage und legt sie dem passenden Bearbeitungsschritt vor.</p></div><blockquote><span>Kundenmail · Beispieldaten</span>„Wir möchten unsere Terrasse erneuern. Könnt ihr uns eine grobe Einschätzung geben?“</blockquote></article>
+      <article id="flow-ai" aria-labelledby="flow-tab-ai"><div><p class="eyebrow">Vorbereitung nach euren Regeln</p><h3>Vorsortieren.<br>Lücken erkennen. Entwerfen.</h3><p>Die KI ordnet die Anfrage ein, markiert fehlende Angaben und formuliert einen Antwortentwurf. Sie erfindet keine Preise oder Termine.</p></div><div class="offer-evidence"><dl><div><dt>Einordnung</dt><dd>Projektanfrage · Terrasse</dd></div><div><dt>Fehlt noch</dt><dd>Fläche, Belag und Ort</dd></div><div><dt>Nächster Schritt</dt><dd>Rückfrage als Entwurf vorbereiten</dd></div></dl><p>„Vielen Dank! Für eine erste Einschätzung brauchen wir noch die ungefähre Fläche, den gewünschten Belag und den Ort.“</p></div></article>
+      <article id="flow-review" aria-labelledby="flow-tab-review"><div><p class="eyebrow">Verantwortung bleibt im Betrieb</p><h3>Preis und Termin prüfen.<br>Dann freigeben.</h3><p>Euer Team prüft den Entwurf und entscheidet, ob Grundlagen für einen Preis und einen Termin vorliegen. Erst nach Freigabe darf die Antwort weitergehen. Fehlen Angaben oder scheitert ein Schritt, bleibt der Fall offen.</p></div><div class="offer-review"><span>Interne Prüfung</span><strong>Noch keine Zusage.</strong><ul><li>Preisgrundlage prüfen</li><li>Termin im Kalender prüfen</li><li>Antwort freigeben oder Rückfrage klären</li></ul></div></article>
+    </div>
+    <p class="offer-disclosure">So könnte ein vereinbarter Ablauf im Betrieb aussehen. Dieses Beispiel zeigt vorbereitete Inhalte: keine Verbindung zum Postfach, keine echte KI und kein Versand.</p>
+  </section>
 
   <section class="example-section" id="beispiel" aria-labelledby="example-title">
     <div class="wrap section">
@@ -76,34 +94,57 @@
 
   <section id="ki-workshops" class="self-workshops" aria-labelledby="self-workshops-title">
     <div class="wrap section">
-      <div class="self-workshop-heading"><p class="eyebrow">RG Labs · Interaktives Probelabor · Workshop 01</p><h2 id="self-workshops-title">Erst verstehen.<br>Dann ausprobieren.</h2><p>Was darf eine KI im Betrieb selbst entscheiden? Lerne die Situation zuerst kennen. Dann übernimmst du selbst – mit Entscheidungen, deren Folgen du direkt siehst.</p></div>
+      <div class="self-workshop-heading"><p class="eyebrow">RG Labs · Interaktives Probelabor · Workshop 01</p><h2 id="self-workshops-title">Erst verstehen.<br>Dann ausprobieren.</h2><p>Die Gratisprobe zeigt, warum klare Regeln wichtiger sind als eine überzeugende KI-Antwort. Ändere eine Freigaberegel und sieh, wie sich der Ablauf verbessert. Ohne Konto, ohne echte KI und ohne Versand.</p></div>
 
       <div class="self-workshop-cards" data-workshop-cards></div>
       <noscript><p>Für die interaktive Übung bitte JavaScript aktivieren. Die übrige Website ist auch ohne JavaScript lesbar.</p></noscript>
       <div id="workshop-player" class="lesson-shell" data-workshop-player hidden></div>
       <div class="self-workshop-privacy"><p data-storage-note>Ohne Anmeldung. Alles läuft nur in diesem geöffneten Tab. Nach dem Neuladen beginnt die Übung von vorn.</p><button class="lesson-quiet" data-reset-workshops hidden>Abschlussstatus zurücksetzen</button></div>
-      <article class="rewind-entry" aria-labelledby="rewind-entry-title"><div><p class="eyebrow">Gratisübung · Fahrradwerkstatt</p><h3 id="rewind-entry-title">Dreh die<br>Entscheidung zurück.</h3><p>Zwei Zusagen für einen Termin. Spule den Fall zurück, ändere eine Betriebsregel und sieh, ob der Fehler wieder passiert.</p><a class="rewind-entry-button" href="praxislabor.html">Übung starten</a></div><div class="rewind-entry-scene" aria-hidden="true"><span>FREITAG · 16:30</span><strong>Lea sagt: gebucht.<br>Sam sagt: gebucht.</strong><div><span>Werkstattkalender</span><b>Frei.</b></div><p>Eine Entscheidung macht den Unterschied.</p></div></article>
+      <article class="rewind-entry" aria-labelledby="rewind-entry-title"><div><p class="eyebrow">Gratisprobe · Freigaben im Betrieb</p><h3 id="rewind-entry-title">Dreh die<br>Entscheidung zurück.</h3><p>Zwei Zusagen für einen Termin. Spule zurück und ändere die Freigaberegel: Erst erfolgreich im Kalender umbuchen, dann bestätigen. Teste, ob so eine Doppelzusage verhindert wird.</p><a class="rewind-entry-button" href="praxislabor.html">Übung starten</a></div><div class="rewind-entry-scene" aria-hidden="true"><span>FREITAG · 16:30</span><strong>Lea sagt: gebucht.<br>Sam sagt: gebucht.</strong><div><span>Werkstattkalender</span><b>Frei.</b></div><p>Eine Entscheidung macht den Unterschied.</p></div></article>
     </div>
   </section>
 
   <section id="workshop" class="workshop section wrap" aria-labelledby="workshop-title">
-    <div class="workshop-heading"><p class="eyebrow">Euer Einstieg in KI</p><h2 id="workshop-title">Klein anfangen.<br>Im Alltag weiterkommen.</h2></div>
+    <div class="workshop-heading"><p class="eyebrow">60-Minuten-Live-Workshop mit Dan</p><h2 id="workshop-title">Eure Routine.<br>Ein klarer Ablauf.</h2></div>
     <div class="workshop-layout">
-      <div class="workshop-intro"><p class="eyebrow">KI für den Büroalltag</p><div class="workshop-time">60<span>Minuten.</span></div><h3>3 Aufgaben.<br><span>Aus eurem Betrieb.</span></h3><div class="workshop-format">Ein Team. Eure Fragen. Gemeinsam ausprobieren.</div></div>
-      <div class="workshop-detail"><p class="workshop-lead">Ein guter Start braucht<br>keine Vorkenntnisse.</p><p>Ihr bringt drei typische Aufgaben mit. Wir üben gemeinsam mit Beispieldaten, erklären die Werkzeuge und entwickeln passende Vorlagen.</p><ul class="workshop-list"><li><strong>An euren Aufgaben lernen</strong><span>Zum Beispiel E-Mails, Angebotstexte oder Notizen.</span></li><li><strong>Ergebnisse einschätzen</strong><span>Was ist brauchbar? Was muss euer Team prüfen?</span></li><li><strong>Selbst weitermachen</strong><span>Drei Vorlagen zum Weiterverwenden im Alltag.</span></li></ul><a class="text-link dark-link" href="#kontakt">Über euren Einstieg sprechen</a></div>
+      <div class="workshop-intro"><p class="eyebrow">Vom Ausprobieren zur Arbeitsroutine</p><div class="workshop-time">60<span>Minuten.</span></div><h3>Eine Routine.<br><span>Aus eurem Betrieb.</span></h3><div class="workshop-format">Auswählen. Regeln festlegen. Gemeinsam testen.</div></div>
+      <div class="workshop-detail"><p class="workshop-lead">Weniger wiederholen.<br>Gezielter arbeiten.</p><p>Ihr bringt typische Aufgaben mit. Gemeinsam wählen wir eine Routine aus und entwerfen einen Ablauf, der zu eurem Betrieb passt. Ihr braucht keine Vorkenntnisse.</p><ul class="workshop-list"><li><strong>1 · Die richtige Routine auswählen</strong><span>Welche Aufgabe fällt oft an? Wo kostet Suchen, Übertragen oder Neuformulieren Zeit? Wir starten bei einer überschaubaren Aufgabe mit klarem Ergebnis.</span></li><li><strong>2 · Automatik und Verantwortung festlegen</strong><span>Was kann nach einer klaren Regel automatisch passieren? Wann übernimmt ein Mensch? Wir definieren Auslöser, KI-Aufgabe, Freigabe und zuständige Person.</span></li><li><strong>3 · Testen und Aufwand vergleichen</strong><span>Euer Team testet mit Beispieldaten – auch mit fehlenden Angaben und Fehlerfällen. Wir vergleichen denselben Fall vorher und nachher: Bearbeitung, Prüfung und Nacharbeit zählen mit.</span></li></ul><a class="text-link dark-link" href="#kontakt">Mit Dan sprechen</a></div>
     </div>
+  </section>
+
+  <section class="offer-outcome section wrap" aria-labelledby="outcome-title">
+    <div class="offer-heading"><p class="eyebrow">Das Ergebnis des Workshops</p><h2 id="outcome-title">Ein Ablauf zum Mitnehmen.<br>Eine Grundlage zum Weiterbauen.</h2><p>Ihr nehmt eine einfache Vorlage für eure ausgewählte Routine mit. Sie beschreibt, was passieren soll und wer Verantwortung übernimmt. Die technische Anbindung an eure Systeme wird anschließend separat besprochen.</p></div>
+    <div class="offer-template"><div><p class="eyebrow">Beispiel · Kundenanfragen vorbereiten</p><dl><div><dt>Auslöser</dt><dd>Eine neue Kundenanfrage trifft ein.</dd></div><div><dt>KI-Aufgabe</dt><dd>Vorsortieren, fehlende Angaben markieren und einen Entwurf erstellen.</dd></div><div><dt>Freigabe</dt><dd>Preis und Termin prüfen. Ohne Freigabe keine Zusage; bei Fehlern zur Prüfung offen lassen.</dd></div><div><dt>Zuständige Person</dt><dd>Im Betrieb namentlich festlegen: Wer prüft den Entwurf und wer übernimmt offene Fälle?</dd></div></dl></div><div class="offer-template-download"><h3>Eure eigene Routine.<br>Vier klare Felder.</h3><p>Die leere Vorlage könnt ihr schon vor dem Gespräch für eine Aufgabe ausfüllen.</p><label for="routine-template">Vorlage für euren Betrieb</label><textarea id="routine-template" readonly spellcheck="false">UNSER KI-ABLAUF
+Aufgabe / gewünschtes Ergebnis:
+
+AUSLÖSER
+Wann beginnt der Ablauf?
+
+KI-AUFGABE
+Was wird nach welchen Regeln vorbereitet? Welche Angaben dürfen genutzt werden?
+
+FREIGABE
+Was muss ein Mensch prüfen? Was passiert bei fehlenden Angaben oder einem Fehler?
+
+ZUSTÄNDIGE PERSON
+Wer gibt frei und wer übernimmt offene Fälle?
+
+TEST MIT BEISPIELDATEN
+Gleichen Fall vorher und nachher bearbeiten. Bearbeitung, Prüfung und Nacharbeit erfassen. Qualität und Fehlerfälle vergleichen.</textarea><button type="button" class="offer-copy" data-copy-routine>Vorlage kopieren</button><p class="offer-copy-status" role="status" data-routine-status></p></div></div>
+    <div class="offer-value"><h3>Entlastung soll sich rechnen.</h3><div><p>Weniger manuelle Schritte und weniger Nacharbeit können Zeit freimachen und Kosten reduzieren. Entscheidend ist, wie oft eine Aufgabe anfällt und wie viel Aufwand der neue Ablauf tatsächlich spart.</p><p>Deshalb vergleichen wir vorher und nachher und berücksichtigen auch Prüfung, Einrichtung, laufende Toolkosten und Pflege. Ob sich eine Umsetzung lohnt, hängt von eurem Betrieb ab. Wir versprechen keine garantierten Einsparungen.</p><a class="text-link dark-link" href="#kontakt">Einen eigenen Ablauf mit Dan besprechen</a></div></div>
   </section>
 
   <section class="faq section wrap" aria-labelledby="faq-title">
     <div class="faq-heading"><p class="eyebrow">Gut zu wissen</p><h2 id="faq-title">Ein paar<br>gute Fragen.</h2><p>Technik darf Fragen aufwerfen.<br>Wir machen sie verständlich.</p></div>
     <div class="faq-list">
-      <details><summary>Müssen wir uns schon mit KI auskennen?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Nein. Wir steigen bei eurem Kenntnisstand ein. Ihr braucht typische Aufgaben aus eurem Alltag und die Bereitschaft, etwas auszuprobieren. Die Werkzeuge erklären wir gemeinsam am Beispiel.</p></details>
+      <details><summary>Geht es nur darum, ChatGPT zu bedienen?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Wir beginnen bei einer wiederkehrenden Aufgabe eures Betriebs. Ihr lernt, wo KI vorbereiten kann, welche Regeln nötig sind und wann ein Mensch übernimmt. Das Ziel ist ein nachvollziehbarer Ablauf mit Test und Zuständigkeit.</p></details>
+      <details><summary>Müssen wir uns schon mit KI auskennen?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Nein. Wir steigen bei eurem Kenntnisstand ein. Ihr braucht typische Aufgaben aus eurem Alltag und die Bereitschaft, etwas auszuprobieren. Wir erklären die Werkzeuge am Beispiel und legen fest, wie sie in euren Ablauf passen.</p></details>
       <details><summary>Arbeiten wir mit echten Kundendaten?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Für den Einstieg verwenden wir erfundene Beispieldaten. Wir besprechen auch, welche vertraulichen Informationen nicht in ein KI-Tool gehören und was vor der weiteren Verwendung geprüft werden muss.</p></details>
-      <details><summary>Brauchen wir gleich eine neue Software?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Nicht für jede Aufgabe ist ein neues Tool nötig. Wir schauen zuerst auf euren bisherigen Ablauf. Manchmal hilft eine gute Vorlage; manchmal ist eine Website oder ein kleines Werkzeug sinnvoll.</p></details>
+      <details><summary>Brauchen wir gleich eine neue Software?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Wir schauen zuerst auf euren bisherigen Ablauf. Manchmal reichen klare Regeln und eine Vorlage. Wenn eine automatische Anbindung an Postfach, Kalender oder andere Systeme sinnvoll ist, besprechen wir Aufwand und Umsetzung separat. Der Workshop ist noch keine fertige technische Integration.</p></details>
     </div>
   </section>
 
-  <section id="kontakt" class="contact" aria-labelledby="contact-title"><div class="wrap section"><p class="eyebrow">Der nächste Schritt</p><div class="contact-layout"><div><h2 id="contact-title">Weniger Aufwand<br>fängt mit einer<br>guten Frage an.</h2><p class="contact-question">Welche Aufgabe kostet euch jede Woche Zeit?</p></div><div class="contact-bottom"><p>Erzählt uns kurz von eurem Betrieb und davon, was euch im Alltag aufhält. Gemeinsam schauen wir, was helfen kann.</p><div id="contact-action"><span data-contact-options>Kontaktmöglichkeiten werden ergänzt</span></div><p class="contact-note">Ein paar Sätze reichen.<br>Eine konkrete Aufgabe ist ein guter Anfang.</p></div></div></div></section>
+  <section id="kontakt" class="contact" aria-labelledby="contact-title"><div class="wrap section"><p class="eyebrow">Der nächste Schritt</p><div class="contact-layout"><div><h2 id="contact-title">Mit Dan sprechen.</h2><p class="contact-question">Welche Aufgabe kostet euch jede Woche Zeit?</p></div><div class="contact-bottom"><p>Welche Routine möchtet ihr vereinfachen? Erzählt Dan kurz, wie sie heute abläuft und wo Zeit verloren geht. Gemeinsam besprecht ihr, ob ein KI-Ablauf helfen kann und welcher nächste Schritt sinnvoll ist.</p><div id="contact-action"><span data-contact-options>Kontaktmöglichkeiten werden ergänzt</span></div><p class="contact-note">Ein konkretes Beispiel reicht für den Anfang.<br>Per E-Mail oder WhatsApp.</p></div></div></div></section>
   </main>
   <footer class="footer wrap"><div class="footer-brand"><a class="brand" href="#start" aria-label="RG Labs — zurück zum Anfang"><img src="assets/rg-labs-logo-schwarz.svg" width="467" height="111" alt="RG Labs" loading="lazy"></a><p>KI verstehen. Möglichkeiten nutzen.</p></div><nav aria-label="Footernavigation"><a href="entwicklung.html">Websites & Apps</a><a href="#ki-workshops">KI-Workshops</a><a href="#workshop">Für Teams</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#start">Zurück nach oben</a></nav></footer>
 </body>
