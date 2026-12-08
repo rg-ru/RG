@@ -1,5 +1,6 @@
 import { workshop } from './content.js';
 import { simulate, initialConfig, blueprint } from './engine.js';
+import { WorkshopGuide } from './guide.js';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const mobile=matchMedia('(max-width: 900px)');
@@ -57,4 +58,12 @@ class Worktower {
   }
 }
 const root=document.querySelector('[data-workshop-player]');
-if(root){root.hidden=false;root.className='wt';const player=new Worktower(root);document.querySelector('[data-reset-workshops]').addEventListener('click',()=>player.act('forget'));document.querySelector('[data-workshop-cards]').hidden=true;}
+if(root){
+  document.querySelector('[data-workshop-cards]').hidden=true;
+  new WorkshopGuide(root,config=>{
+    root.className='wt';const player=new Worktower(root);player.config=config;player.render();
+    player.root.querySelector('#wt-case-title')?.focus({preventScroll:true});
+    player.root.scrollIntoView({block:'start',behavior:motion.matches?'instant':'smooth'});
+    document.querySelector('[data-reset-workshops]').addEventListener('click',()=>player.act('forget'));
+  });
+}

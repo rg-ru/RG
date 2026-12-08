@@ -185,3 +185,13 @@ Geprüft:
 ## Datenschutzabgleich vor Upload
 
 Die aktuelle Übung greift nicht mehr auf Local Storage zu. Abschlussstatus und Entscheidungen bleiben ausschließlich im Arbeitsspeicher des geöffneten Tabs. Datenschutzhinweise wurden daran angepasst; der Ort wird vollständig als Korschenbroich (Glehn) angegeben. Frühere Abschnitte über dauerhaft gespeicherten Abschlussstatus beschreiben den bisherigen Stand.
+
+## Geführter Einstieg in die Übungen
+
+Worktower startet mit einer kurzen Einführung in den fiktiven Malerbetrieb. Drei Szenen erklären Betrieb, Flächenfalle und Aufgabe. Danach führen vier Entscheidungen durch Datenauswahl, Quellenprüfung, Rückfragen und Freigabe. Die Auswirkungen wechseln direkt mit der Auswahl. Ein antippbares Zimmer erklärt Boden- und Wandfläche. Der anschließende Test verwendet die bestehende Regel-Engine für alle vier Fälle. Riskante Entscheidungen können gezielt überarbeitet werden; Vorlage und freies Labor bleiben erreichbar.
+
+Die Fahrradwerkstatt erklärt Kalender, Anfragen und Experiment vor der bisherigen Simulation. Eine Mitdenkfrage bereitet auf den Unterschied zwischen Chat und Kalender vor. Beide Einführungen sind überspringbar, manuell steuerbar und optional automatisch abspielbar. Bei reduzierter Bewegung starten sie ohne automatische Wechsel; Tastaturnavigation stoppt laufende Wechsel. Es gibt keine neue Speicherung oder Netzwerkanfrage.
+
+Inhalte: `workshops/guide-content.js` und `workshops/rewind/intro-content.js`. Oberfläche: `workshops/guide.js`, `workshops/guide.css` und `workshops/rewind/intro.js`. Regel-Logik bleibt in den bestehenden Engines. Diese Überarbeitung wird auf ausdrücklichen Wunsch des Inhabers als vorläufige GitHub-Pages-Version veröffentlicht.
+
+Browserprüfung: Einführung, Pause, Szenenauswahl und Überspringen; Zimmer-Hotspots; beide Datenauswahlen; sichere Entscheidungen mit 4/4 Prüffällen; riskante Entscheidungen mit 0/4 und Rücksprung zur passenden Regel; Kopieren; Übergang ins freie Labor; Fahrradwerkstatt mit Mitdenkfrage und anschließendem Doppelzusage-Lauf. Bei 390 und 320 Pixeln keine horizontale Überbreite. JavaScript-Konsole ohne Fehler.

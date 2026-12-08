@@ -1,5 +1,6 @@
 import { scenario } from './scenario.js';
 import { initialState, applyStep, inspect } from './engine.js';
+import { explainReplay } from './intro.js';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 class DecisionReplay {
@@ -97,4 +98,5 @@ class DecisionReplay {
   }
   async copy(){const area=this.root.querySelector('[data-template]');try{if(!navigator.clipboard?.writeText)throw Error();await navigator.clipboard.writeText(area.value);if(this.root.contains(area))this.say('✓ Betriebsregel kopiert. Vor dem echten Einsatz an euren Kalender und eure Zuständigkeiten anpassen.');}catch{if(!this.root.contains(area))return;area.focus({preventScroll:true});area.select();area.setSelectionRange(0,area.value.length);this.say('Die Regel ist markiert. Wähle Kopieren im Auswahlmenü oder nutze Strg+C / ⌘C.');}}
 }
-new DecisionReplay(document.querySelector('#replay-app'));
+const replayRoot=document.querySelector('#replay-app');
+explainReplay(replayRoot,()=>new DecisionReplay(replayRoot));
