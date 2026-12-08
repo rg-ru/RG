@@ -2,7 +2,16 @@
 
 Minimalistische, deutschsprachige Website für KI-Schulungen, einfachere Büroabläufe sowie Websites und kleine Tools für kleine Unternehmen. Quellcode der RG-Labs-Website. Die Website wurde noch nicht öffentlich bereitgestellt.
 
-Der unveränderte Einstieg zeigt eine Anfrage-/Ergebnis-Vorschau neben der Hauptbotschaft. Darunter folgen unterschiedlich aufgebaute Leistungsbereiche, ein Website-Konzept als Illustration und eine direkte Gegenüberstellung von Anfrage und Antwortentwurf. Der Workshop erklärt den Einstieg; native aufklappbare Fragen ergänzen die Orientierung vor dem Kontaktbereich. Die Vorschau verlinkt auf die interaktive Demo. Dezente Hover-Effekte beachten die Einstellung für reduzierte Bewegung. Keine zusätzlichen Abhängigkeiten oder externen Assets.
+Die Startseite bietet zwei klare Wege: „Entwickeln lassen“ für Websites und Apps sowie „KI-Workshops“ zum Lernen und Ausprobieren. Weiter unten erklären zwei kurze Abschnitte die Angebote. Schwarz, Weiß, Grau, Wortmarke und Typografie bleiben erhalten. Keine zusätzlichen Abhängigkeiten oder externen Assets.
+
+## Seitenstruktur
+
+- `index.html`: Übersicht mit zwei Einstiegen, Erklärungen und Kontakt.
+- `entwicklung.html`: Websites, Apps, digitale Tools und Projektablauf.
+- `ki-workshops.html`: kurze Demo, Worktower, Gratisübung und 60-Minuten-Live-Workshop.
+- `praxislabor.html`: spielbare Übung „Dreh die Entscheidung zurück“.
+
+Die neue Seitenstruktur wurde ausschließlich lokal umgesetzt. Bestehende veröffentlichte Versionen wurden nicht verändert.
 
 ## Animationen
 
@@ -34,7 +43,8 @@ npm run preview
 
 ## Inhalte ändern
 
-- Texte, Abschnitte und vier Demo-Ansichten: `index.html`.
+- Übersicht: `index.html`; Entwicklung: `entwicklung.html`; Workshops und vier Demo-Ansichten: `ki-workshops.html`.
+- Gestaltung und dezente Einblendungen der Übersicht und Entwicklung: `assets/overview.css` und `assets/overview.js`.
 - Farben, Abstände und responsive Darstellung: `styles.css`.
 - Die originale weiße SVG-Wortmarke aus dem Starterpaket: `assets/rg-labs-logo.svg`. Sie erscheint auf dunklem Hintergrund. Die mitgelieferte schwarze Variante steht im Footer. Beide SVG-Dateien verwenden Pfade und benötigen keine installierte Schrift.
 - Favicon: `assets/rg-labs-favicon.svg`.
@@ -50,9 +60,9 @@ Zugängliche Chats zur Umbenennung und bisherigen Website-Arbeit wurden gelesen.
 
 ## GitHub und Hosting
 
-Zielrepository für den Quellcode: https://github.com/rg-ru/RG (privat). Der Pages-Workflow ist vorbereitet; die Website wurde noch nicht öffentlich bereitgestellt.
+Zielrepository für den Quellcode: https://github.com/rg-ru/RG (öffentlich). GitHub Pages stellt die vorläufige Vorschau bereit.
 
-`.github/workflows/pages.yml` baut die Website und veröffentlicht ausschließlich `dist/`. Der Workflow startet manuell über **Actions → GitHub Pages preview → Run workflow**, nicht bei jedem Push. Vorher unter **Settings → Pages → Build and deployment → Source** „GitHub Actions“ auswählen. Die Pfade funktionieren auch unter `/<repository>/`. Keine Domain oder CNAME-Datei ist erforderlich. HTTPS nach Einrichtung aktivieren und die erzeugte HTTPS-Adresse prüfen.
+`.github/workflows/pages.yml` baut die Website und veröffentlicht ausschließlich `dist/`. Der Workflow startet bei einem Push auf `main` oder manuell über **Actions → GitHub Pages preview → Run workflow**. Vorher unter **Settings → Pages → Build and deployment → Source** „GitHub Actions“ auswählen. Die Pfade funktionieren auch unter `/<repository>/`. Keine Domain oder CNAME-Datei ist erforderlich. HTTPS nach Einrichtung aktivieren und die erzeugte HTTPS-Adresse prüfen.
 
 GitHub Free unterstützt Pages aus öffentlichen Repositories; für Pages aus privaten Repositories ist ein entsprechender kostenpflichtiger Tarif erforderlich. Auch eine Veröffentlichung aus einem privaten Repository ist nicht automatisch eine private Website. Ein öffentliches Repository macht auch die im Impressum enthaltene Anschrift und die Kontaktdaten öffentlich.
 
@@ -106,3 +116,72 @@ Quellen für die rechtlichen Angaben:
 - https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679
 - https://www.microsoft.com/de-de/privacy/privacystatement
 - https://www.whatsapp.com/legal/privacy-policy-eea
+
+## Worktower – lokaler Workshop 01
+
+Worktower ersetzt die bisherige einfache Prompt-Übung durch ein frei veränderbares Prozessmodell. Die Erweiterung wurde nur lokal umgesetzt; kein Upload oder Deployment wurde ausgelöst.
+
+Unter http://127.0.0.1:4173/ki-workshops.html#ki-workshops entsteht ein Ablauf mit vier Etagen: Eingang, Verstehen, Entscheiden und Ausgang. Jede Etage hat zwei Einstellungen, insgesamt also 16 Konfigurationen. Vier fiktive Kundenfälle prüfen Flächenbedeutung/fehlende Angaben, eingeschleuste Rabatt-Anweisungen, unnötige private Daten und einen vollständigen Auftrag.
+
+Ein Test zeigt den konkreten Eingabetext, die Verarbeitungsschritte, Quellen in einer Belegkarte, den Antwortentwurf und drei Prüfungen pro Fall. Fehler führen direkt zur passenden Etage. Einstellungen ändern das Ergebnis tatsächlich. Nach einer Änderung sind alte Testergebnisse ausdrücklich ungültig; für den vollständigen Abschluss ist ein neuer Stresstest über alle vier Fälle nötig. Der erste Stresstest wird mit dem späteren Ergebnis verglichen. Ein Bauplan kann anschließend angesehen und kopiert werden.
+
+Die Berechnung nutzt feste Rechenregeln. Der fiktive Preis von 12 € pro m² ist ausschließlich Lernmaterial, kein Marktpreis und kein echtes Angebot. Auch der simulierte ungeprüfte Ausgang versendet nichts. Die Fälle und ihre Ergebnisse sind ein deterministisches Lehrmodell, kein Nachweis für das Verhalten oder die Sicherheit eines realen Sprachmodells.
+
+Dateien:
+
+- `workshops/content.js`: Fälle, Quellen und Etagen mit Lernkonzepten.
+- `workshops/engine.js`: von der Oberfläche getrennte Simulation und Bauplan-Export.
+- `workshops/workshops.js`: Oberfläche, Navigation, Fokus, Testzustand und Kopieren.
+- `workshops/workshops.css`: Layout mit drei Spalten am Desktop; am Handy wechseln Tabs zwischen Fall, Aufbau und Ergebnis.
+- `tests/worktower.test.mjs`: acht Prüfungen einschließlich aller 16 Konfigurationen, Quellenschutz, Datenfilter, Berechnungen, Zustandsunveränderlichkeit und Export.
+
+Start: `npm run dev`. Prüfen: `npm run check`, `npm test`, `npm run build`.
+
+Keine Framework-Abhängigkeiten, Live-KI, API-Schlüssel, Konten oder zusätzlichen Netzwerkaufrufe der Übung. Manifest und Offline-Service-Worker können später ergänzt werden; gegenwärtig wird kein Offline-Cache registriert. Fälle, Einstellungen und Testergebnisse bleiben im Arbeitsspeicher. Nur abgeschlossene Workshop-IDs werden lokal unter `rg-labs-workshops-completed-v1` gespeichert. Gesperrter Speicher blockiert die Übung nicht.
+
+Geprüft im Browser: Ausgangsentwurf mit Fehltests, Reparatursprünge und Fokus, erneute Prüfung nach Änderungen, alle vier bestandenen Fälle, Belegkarte, herausgefilterte private Angaben, Bauplan und Neustart. Mobilansichten mit 320 und 390 Pixeln ohne horizontalen Überlauf; Desktop mit 1440 Pixeln; Tastaturnavigation der Tabs und Einstellungen; keine Konsolenfehler. Reduzierte Bewegung und blockierter Speicher wurden in einer isolierten QA-Seite simuliert. Der an die Clipboard-API übergebene Text wurde dort exakt mit dem Bauplan verglichen, außerdem die vollständige Textauswahl bei verweigertem Clipboard-Zugriff geprüft. Kein Test auf einem physischen iPhone/Safari und kein Screenreader-Test.
+
+## Praxislabor: „Dreh die Entscheidung zurück“
+
+`praxislabor.html` wurde neu angelegt und im bestehenden Workshop-Bereich der Startseite als Gratisübung verlinkt. Die kurze Terrassen-Demo und der 60-Minuten-Live-Workshop wurden bytegenau mit dem bisherigen Stand verglichen und unverändert gelassen. Worktower bleibt ebenfalls erhalten. Nichts wurde veröffentlicht oder auf GitHub hochgeladen.
+
+Lokale URL: http://127.0.0.1:4173/praxislabor.html. Start mit `npm run dev`. Die Seite ist auch im Produktions-Build enthalten (`npm run build`, danach `npm run preview`; gegebenenfalls einen anderen Port wählen).
+
+Die erste Regel bestätigt Termine ausschließlich per Nachricht. Lea und Sam erhalten so denselben Freitagstermin, während Leas Dienstagstermin im Kalender bleibt. Der erste widersprüchliche Schritt wird im Ereignisverlauf ausdrücklich markiert. „Fehlerstelle zeigen“ führt zu diesem Eintrag.
+
+„Zur Entscheidung zurück“ stellt Chat, Kalender und Ereignisverlauf exakt wieder her. Die folgenden Anfragen und ihre Reihenfolge bleiben identisch. Nur die Regel kann geändert werden. Bei „Erst im Kalender umbuchen, dann bestätigen“ wird Lea atomar auf Freitag verschoben; erst danach darf sie eine Zusage erhalten. Sam bekommt keine zweite Zusage für diesen Platz. Die ursprünglichen und neuen Endstände werden unabhängig gespeichert und nebeneinander verglichen.
+
+Der optionale Fehlertest simuliert einen nicht speicherbaren Kalender. In diesem Test schlagen sowohl Leas Umbuchung als auch Sams anschließender Reservierungsversuch fehl. Der bisherige Kalendereintrag bleibt bestehen. Beide Fälle bleiben intern offen; es entstehen keine ausgehenden Terminzusagen.
+
+Trennung der Umsetzung:
+
+- `workshops/rewind/scenario.js`: Beispielszenario, Nachrichten, Regeln, Ereignisreihenfolgen und kopierbare Vorlage.
+- `workshops/rewind/engine.js`: reine Zustandsfunktionen, atomare Kalenderoperationen und Konsistenzprüfung.
+- `workshops/rewind/ui.js`: Abspielen, Pause, Einzelschritt, Überspringen, Zurückspulen, Vergleich und Kopieren.
+- `workshops/rewind/rewind.css`: responsive Darstellung und Bewegung.
+- `tests/rewind.test.mjs`: neun Tests für Ausgangspunkt, Doppelzusage, Bruchpunkt, Reihenfolge, atomare Änderungen, Fehlerfall und identische Eingänge.
+
+Es gibt keine Live-KI, E-Mail-Abfrage, Kalenderintegration oder echten Versand. Die neue Übung nutzt weder Local Storage noch Tracking; alle Laufzustände bleiben im Arbeitsspeicher. Ein Neuladen oder „Neu starten“ setzt sie zurück. Vor einer echten Anwendung müssen insbesondere Speicherbestätigung und konkurrierende Buchungen im tatsächlichen Kalendersystem geprüft werden.
+
+Geprüft:
+
+- Einstieg über den Startseitenlink, erster Konfliktlauf, Pause/Einzelschritt und sofortiger Ergebnis-Sprung.
+- Exakte Gleichheit der sichtbaren Kalender-, Chat- und Verlaufsdaten nach dem Zurückspulen mit dem ersten Ausgangspunkt.
+- Erneuter Mail-Lauf erzeugt denselben Fehler; Regelwechsel verhindert Doppelzusage und gibt Dienstag frei.
+- Erzwungener Speicherfehler erzeugt keine ausgehenden Nachrichten und hält die Fälle offen.
+- Gegenüberstellung beider Verläufe, korrekt übergebener Clipboard-Text und vollständig markierter Text bei verweigertem Clipboard-Zugriff. Das exakte Clipboard-Argument wurde in einer isolierten QA-Seite erfasst; es werden keine QA-Overrides ausgeliefert.
+- Neustart, Tastaturbedienung sowie 320- und 390-Pixel-Ansichten ohne horizontalen Überlauf. Desktop zeigt Chat und Kalender nebeneinander, mobil stehen die Bereiche untereinander.
+- Reduzierte Bewegung in einer isolierten Testseite simuliert: alle Ergebnisse sofort und ohne Animation erreichbar.
+- Automatisches Abspielen beider Regeln im tatsächlich ausgelieferten Produktions-Build, keine Browser-Konsolenfehler. Entwicklungs- und Produktionsserver liefern HTML, Module, Stylesheet und Logo mit HTTP 200; lokale Links und Anker sind gültig.
+- `npm run check`, alle 17 Tests und `npm run build` erfolgreich. Kein physischer iPhone-/Safari-Test und kein Screenreader-Test.
+
+## Prüfung der neuen Übersicht
+
+- Zwei Einstiege im Browser geöffnet; Entwicklung, Kontakt, Workshop und Gratisübung erreichbar.
+- Startseite bei 1440, 390 und 320 Pixeln geprüft: beide Hauptoptionen im ersten Bildschirm und keine horizontale Überbreite. Scrollabschnitt am Handy geprüft.
+- Kurze Demo und 60-Minuten-Live-Workshop unverändert übernommen.
+- Syntaxprüfung, 17 Simulationstests und Produktions-Build erfolgreich. Lokale Links, Assets und Sprungziele der sechs gebauten HTML-Seiten geprüft.
+
+## Datenschutzabgleich vor Upload
+
+Die aktuelle Übung greift nicht mehr auf Local Storage zu. Abschlussstatus und Entscheidungen bleiben ausschließlich im Arbeitsspeicher des geöffneten Tabs. Datenschutzhinweise wurden daran angepasst; der Ort wird vollständig als Korschenbroich (Glehn) angegeben. Frühere Abschnitte über dauerhaft gespeicherten Abschlussstatus beschreiben den bisherigen Stand.

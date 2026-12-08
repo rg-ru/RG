@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="KI im Betrieb verstehen und ausprobieren: kostenlose Simulationen, interaktive Übungen und ein 60-Minuten-Workshop fürs Team.">
+  <title>KI-Workshops — RG Labs</title>
+  <link rel="icon" href="assets/rg-labs-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="workshops/workshops.css">
+  <script type="module" src="workshops/workshops.js"></script>
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="dark-intro masthead">
+    <header class="header wrap">
+      <a class="brand" href="index.html" aria-label="RG Labs — Startseite"><img src="assets/rg-labs-logo.svg" width="467" height="111" alt="RG Labs"></a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#beispiel">Kurz-Demo</a>
+        <a href="#ki-workshops" aria-label="KI-Workshops">Workshops</a>
+        <a href="#kontakt" class="nav-contact">Kontakt</a>
+      </nav>
+    </header>
+  </div>
+  <main id="inhalt">
+    <div class="dark-intro">
+      <section id="start" class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow hero-label">KI für euren Betriebsalltag</p>
+            <h1 id="hero-title">KI verstehen.<br><span>Im Alltag anwenden.</span></h1>
+            <p class="hero-description">Probiert KI an konkreten Aufgaben aus. Entdeckt unsere Gratisübungen oder lernt mit eurem Team, wie ihr KI im Betrieb sinnvoll einsetzt.</p>
+            <div class="hero-actions"><a class="button button-light" href="praxislabor.html">Gratisübung starten</a><a class="text-link" href="#workshop">Live-Workshop</a></div>
+          </div>
+          <a class="hero-preview" href="#beispiel" aria-label="Kurze KI-Demo entdecken">
+            <div class="preview-caption"><span>Von der Anfrage zum nächsten Schritt</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6M9 13h4"/></svg></div>
+            <div class="preview-request"><div class="preview-card-heading"><span class="preview-avatar">K</span><span>Kundenanfrage<small>Beispiel · Handwerksbetrieb</small></span><span class="preview-mail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span></div><p>„Wir möchten unsere Terrasse erneuern. Könnt ihr uns eine grobe Einschätzung geben?“</p></div>
+            <div class="preview-connection" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="preview-result"><div class="preview-card-heading"><span class="preview-monogram">RG</span><span>Aus Text wird Struktur.<small>Ein möglicher nächster Schritt</small></span></div><p>Freundlich antworten.<br>Die richtigen Fragen stellen.</p><div class="preview-tags"><span>Fläche</span><span>Belag</span><span>Ort</span></div><div class="preview-review"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m7 10 2 2 4-4"/></svg><span>Vom Team prüfen lassen</span></div></div>
+            <div class="preview-bottom"><span>Mit erfundenen Beispieldaten</span><span>Demo ansehen</span></div>
+          </a>
+        </div>
+        <div class="hero-baseline"><p>Für kleine Unternehmen.<br><span>Mit großen Möglichkeiten.</span></p><div class="hero-topics" aria-label="Unsere Schwerpunkte"><span>Ausprobieren</span><span>Verstehen</span><span>Im Team anwenden</span></div></div>
+      </section>
+  </div>
+
+  <section class="example-section" id="beispiel" aria-labelledby="example-title">
+    <div class="wrap section">
+      <div class="example-heading"><div><p class="eyebrow">KI im Büroalltag · selbst entdecken</p><h2 id="example-title">Eine Nachricht.<br>Mehr Möglichkeiten.</h2></div><p>Aus der Anfrage werden ein Entwurf, sinnvolle Rückfragen oder eine Nachfassmail. Wechselt die Ansicht und entdeckt die Möglichkeiten.</p></div>
+      <div class="demo">
+        <div class="demo-topbar"><span class="demo-name"><img src="assets/rg-labs-logo-schwarz.svg" width="467" height="111" alt="RG Labs"><span>/ Büroalltag</span></span><span class="demo-badge">Beispieldaten · Handwerk</span></div>
+        <div class="demo-content">
+          <aside class="demo-context"><div class="source-heading"><div class="context-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><rect x="5" y="8" width="30" height="24" rx="5"/><path d="m6 11 14 11 14-11"/></svg></div><p class="eyebrow">So kommt sie an</p></div><h3>Die Anfrage.</h3><blockquote>Hallo, wir möchten unsere Terrasse erneuern. Könnt ihr uns eine grobe Einschätzung geben?</blockquote><div class="context-label">Terrasse erneuern</div><div class="source-insight"><span>Der nächste Schritt</span><p>Für eine Einschätzung fehlen noch Angaben. Genau hier kann ein Entwurf helfen.</p></div></aside>
+          <div class="demo-workspace">
+            <div class="demo-tabs" role="tablist" aria-label="Ansichten des Beispiels" hidden>
+              <button id="tab-anfrage" type="button" role="tab" aria-selected="false" aria-controls="panel-anfrage" tabindex="-1">Original</button>
+              <button id="tab-antwort" type="button" role="tab" aria-selected="true" aria-controls="panel-antwort" tabindex="0">Antwort</button>
+              <button id="tab-angaben" type="button" role="tab" aria-selected="false" aria-controls="panel-angaben" tabindex="-1">Rückfragen</button>
+              <button id="tab-nachfassen" type="button" role="tab" aria-selected="false" aria-controls="panel-nachfassen" tabindex="-1">Nachfassen</button>
+            </div>
+            <div class="demo-panel" id="panel-anfrage"><p class="panel-label">Kundenanfrage</p><h4>„Wir möchten unsere Terrasse erneuern.“</h4><p>Hallo, wir möchten unsere Terrasse erneuern. Könnt ihr uns eine grobe Einschätzung geben?</p><div class="panel-footnote">Wenig Text. Noch viele offene Fragen.</div></div>
+            <div class="demo-panel" id="panel-antwort"><p class="panel-label">Antwortentwurf · vor Versand prüfen</p><h4>Freundlich antworten.<br>Gezielt nachfragen.</h4><p>Hallo, vielen Dank für die Anfrage! Für eine erste Einschätzung brauchen wir noch die ungefähre Fläche, den gewünschten Belag und den Ort. Wenn ihr mögt, schickt uns ein paar Fotos. Danach sagen wir euch, ob ein Vor-Ort-Termin sinnvoll ist.</p><div class="panel-footnote">Kein erfundener Preis. Keine Zusage ohne Grundlage.</div></div>
+            <div class="demo-panel" id="panel-angaben"><p class="panel-label">Checkliste für die weitere Bearbeitung</p><h4>Was fürs Angebot<br>noch fehlt.</h4><ul class="information-list"><li>Ungefähre Fläche der Terrasse</li><li>Gewünschter Belag</li><li>Ort des Projekts</li><li>Fotos der aktuellen Situation</li></ul><div class="panel-footnote">Das Team entscheidet, ob ein Vor-Ort-Termin nötig ist.</div></div>
+            <div class="demo-panel" id="panel-nachfassen"><p class="panel-label">Nachfassmail · vor Versand prüfen</p><h4>Den Kontakt<br>wieder aufnehmen.</h4><p>Hallo, wir wollten kurz nachfragen, ob die Erneuerung eurer Terrasse noch aktuell ist. Wenn ja, schickt uns gern die ungefähre Fläche, den gewünschten Belag und den Ort. Mit ein paar Fotos können wir den nächsten Schritt besser einschätzen.</p><div class="panel-footnote">Nur versenden, wenn die Nachfrage zum bisherigen Kontakt passt.</div></div>
+          </div>
+        </div>
+        <div class="demo-review"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m7 10 2 2 4-4"/></svg><p>KI bereitet vor. <strong>Euer Team entscheidet.</strong></p></div>
+      </div>
+      <p class="demo-disclaimer">Vereinfachtes Beispiel mit erfundenen Daten und vorbereiteten Texten. Diese Demo ruft keine KI auf und verschickt keine Nachrichten. Entwürfe werden vor dem Versand geprüft.</p>
+    </div>
+  </section>
+
+  <section id="ki-workshops" class="self-workshops" aria-labelledby="self-workshops-title">
+    <div class="wrap section">
+      <div class="self-workshop-heading"><p class="eyebrow">RG Labs · Interaktives Probelabor · Workshop 01</p><h2 id="self-workshops-title">Worktower.</h2><p>Baue deinen eigenen KI-Ablauf. Teste ihn mit vier Kundenfällen. Finde heraus, warum er scheitert – und wie du ihn zuverlässig vorbereiten lässt.</p></div>
+      <article class="rewind-entry" aria-labelledby="rewind-entry-title"><div><p class="eyebrow">Gratisübung · Fahrradwerkstatt</p><h3 id="rewind-entry-title">Dreh die<br>Entscheidung zurück.</h3><p>Zwei Zusagen für einen Termin. Spule den Fall zurück, ändere eine Betriebsregel und sieh, ob der Fehler wieder passiert.</p><a class="rewind-entry-button" href="praxislabor.html">Übung starten</a></div><div class="rewind-entry-scene" aria-hidden="true"><span>FREITAG · 16:30</span><strong>Lea sagt: gebucht.<br>Sam sagt: gebucht.</strong><div><span>Werkstattkalender</span><b>Frei.</b></div><p>Eine Entscheidung macht den Unterschied.</p></div></article>
+      <div class="self-workshop-cards" data-workshop-cards></div>
+      <noscript><p>Für die interaktive Übung bitte JavaScript aktivieren. Die übrige Website ist auch ohne JavaScript lesbar.</p></noscript>
+      <div id="workshop-player" class="lesson-shell" data-workshop-player hidden></div>
+      <div class="self-workshop-privacy"><p data-storage-note>Ohne Anmeldung. Alles läuft nur in diesem geöffneten Tab. Nach dem Neuladen beginnt die Übung von vorn.</p><button class="lesson-quiet" data-reset-workshops hidden>Abschlussstatus zurücksetzen</button></div>
+    </div>
+  </section>
+
+  <section id="workshop" class="workshop section wrap" aria-labelledby="workshop-title">
+    <div class="workshop-heading"><p class="eyebrow">Euer Einstieg in KI</p><h2 id="workshop-title">Klein anfangen.<br>Im Alltag weiterkommen.</h2></div>
+    <div class="workshop-layout">
+      <div class="workshop-intro"><p class="eyebrow">KI für den Büroalltag</p><div class="workshop-time">60<span>Minuten.</span></div><h3>3 Aufgaben.<br><span>Aus eurem Betrieb.</span></h3><div class="workshop-format">Ein Team. Eure Fragen. Gemeinsam ausprobieren.</div></div>
+      <div class="workshop-detail"><p class="workshop-lead">Ein guter Start braucht<br>keine Vorkenntnisse.</p><p>Ihr bringt drei typische Aufgaben mit. Wir üben gemeinsam mit Beispieldaten, erklären die Werkzeuge und entwickeln passende Vorlagen.</p><ul class="workshop-list"><li><strong>An euren Aufgaben lernen</strong><span>Zum Beispiel E-Mails, Angebotstexte oder Notizen.</span></li><li><strong>Ergebnisse einschätzen</strong><span>Was ist brauchbar? Was muss euer Team prüfen?</span></li><li><strong>Selbst weitermachen</strong><span>Drei Vorlagen zum Weiterverwenden im Alltag.</span></li></ul><a class="text-link dark-link" href="#kontakt">Über euren Einstieg sprechen</a></div>
+    </div>
+  </section>
+
+  <section class="faq section wrap" aria-labelledby="faq-title">
+    <div class="faq-heading"><p class="eyebrow">Gut zu wissen</p><h2 id="faq-title">Ein paar<br>gute Fragen.</h2><p>Technik darf Fragen aufwerfen.<br>Wir machen sie verständlich.</p></div>
+    <div class="faq-list">
+      <details><summary>Müssen wir uns schon mit KI auskennen?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Nein. Wir steigen bei eurem Kenntnisstand ein. Ihr braucht typische Aufgaben aus eurem Alltag und die Bereitschaft, etwas auszuprobieren. Die Werkzeuge erklären wir gemeinsam am Beispiel.</p></details>
+      <details><summary>Arbeiten wir mit echten Kundendaten?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Für den Einstieg verwenden wir erfundene Beispieldaten. Wir besprechen auch, welche vertraulichen Informationen nicht in ein KI-Tool gehören und was vor der weiteren Verwendung geprüft werden muss.</p></details>
+      <details><summary>Brauchen wir gleich eine neue Software?<span class="faq-toggle" aria-hidden="true"></span></summary><p>Nicht für jede Aufgabe ist ein neues Tool nötig. Wir schauen zuerst auf euren bisherigen Ablauf. Manchmal hilft eine gute Vorlage; manchmal ist eine Website oder ein kleines Werkzeug sinnvoll.</p></details>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact" aria-labelledby="contact-title"><div class="wrap section"><p class="eyebrow">Der nächste Schritt</p><div class="contact-layout"><div><h2 id="contact-title">Weniger Aufwand<br>fängt mit einer<br>guten Frage an.</h2><p class="contact-question">Welche Aufgabe kostet euch jede Woche Zeit?</p></div><div class="contact-bottom"><p>Erzählt uns kurz von eurem Betrieb und davon, was euch im Alltag aufhält. Gemeinsam schauen wir, was helfen kann.</p><div id="contact-action"><span data-contact-options>Kontaktmöglichkeiten werden ergänzt</span></div><p class="contact-note">Ein paar Sätze reichen.<br>Eine konkrete Aufgabe ist ein guter Anfang.</p></div></div></div></section>
+  </main>
+  <footer class="footer wrap"><div class="footer-brand"><a class="brand" href="#start" aria-label="RG Labs — zurück zum Anfang"><img src="assets/rg-labs-logo-schwarz.svg" width="467" height="111" alt="RG Labs" loading="lazy"></a><p>KI verstehen. Möglichkeiten nutzen.</p></div><nav aria-label="Footernavigation"><a href="entwicklung.html">Websites & Apps</a><a href="#ki-workshops">KI-Workshops</a><a href="#workshop">Für Teams</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#start">Zurück nach oben</a></nav></footer>
+</body>
+</html>

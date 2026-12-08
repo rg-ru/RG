@@ -19,9 +19,9 @@ const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(url.pathname);
     const relative = pathname.endsWith('/') ? `${pathname}index.html` : pathname;
     const requested = path.resolve(root, `.${relative}`);
-    const allowed = new Set(['index.html', 'impressum.html', 'datenschutz.html', 'styles.css', 'config.js', 'app.js']);
+    const allowed = new Set(['index.html', 'entwicklung.html', 'ki-workshops.html', 'praxislabor.html', 'impressum.html', 'datenschutz.html', 'styles.css', 'config.js', 'app.js']);
     const localPath = path.relative(root, requested);
-    if (!allowed.has(localPath) && !localPath.startsWith(`assets${path.sep}`)) throw new Error('Not found');
+    if (!allowed.has(localPath) && !localPath.startsWith(`assets${path.sep}`) && !localPath.startsWith(`workshops${path.sep}`)) throw new Error('Not found');
     const file = await realpath(requested);
     if (!file.startsWith(`${root}${path.sep}`) || !(await stat(file)).isFile()) throw new Error('Not found');
     let data = await readFile(file);
